@@ -528,9 +528,6 @@ function AppMain() {
                     <p className="text-[10px] uppercase tracking-[0.3em] text-text-muted/60 mb-2">
                       {lang === "pt" ? "Sala de controlo" : "control room"}
                     </p>
-                    <h3 className="font-display text-2xl sm:text-3xl text-text">
-                      {lang === "pt" ? "Leituras rápidas com aura de relatório premium" : "Fast reads with premium-report energy"}
-                    </h3>
                   </div>
                   <div className="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/20 border border-white/8 text-[10px] uppercase tracking-[0.26em] text-accent">
                     live
