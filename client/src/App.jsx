@@ -525,9 +525,6 @@ function AppMain() {
               <div className="hero-card rounded-[2rem] p-6 sm:p-7 editorial-grid overflow-hidden">
                 <div className="flex items-center justify-between mb-8">
                   <div>
-                    <p className="text-[10px] uppercase tracking-[0.3em] text-text-muted/60 mb-2">
-                      {lang === "pt" ? "Sala de controlo" : "control room"}
-                    </p>
                   </div>
                   <div className="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/20 border border-white/8 text-[10px] uppercase tracking-[0.26em] text-accent">
                     live
